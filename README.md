@@ -27,3 +27,5 @@ Literally Sidestore/AltStore Sources
 [iSH AltStore Repo](https://ish.app/altstore.json)
 
 [EthMods (Formerly SultanMods DEPRECATED)](https://repo.ethsign.fyi)
+
+[Kevin's GitHub Sideload Source](https://kb01111.github.io/Sideload-Sources/)
