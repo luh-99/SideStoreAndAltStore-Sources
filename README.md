@@ -29,3 +29,37 @@ Literally Sidestore/AltStore Sources
 [EthMods (Formerly SultanMods DEPRECATED)](https://repo.ethsign.fyi)
 
 [Kevin's GitHub Sideload Source](https://kb01111.github.io/Sideload-Sources/)
+
+[Driftywinds AltStore Repo](https://driftywinds.github.io/AltStore/apps.json)
+
+[OwO Source](https://repo.owo.network/)
+
+[NeonCat-OG iPA Library](https://raw.githubusercontent.com/Neoncat-OG/TrollStore-IPAs/main/apps_esign.json)
+
+[Panda App Ru++](https://raw.githubusercontent.com/vizunchik/AltStoreRus/master/apps.json)
+
+[swaggyP36000](https://shrublibrary.pages.dev/?repo=raw-githubusercontent-com-swaggyp36000-trollstore-ipas-main-apps-esign-json)
+
+[Sidelix App Store by NabzClan](https://appstore.sidelix.vip/repos/altstore.php)
+
+[Build Store](https://raw.githubusercontent.com/drphe/KhoIPA/refs/heads/main/upload/repo.buildstore.json)
+
+[AltGallery](https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/all-apps.json)
+
+[DanielTheManiel's Repo](https://raw.githubusercontent.com/Dan1elTheMan1el/IOS-Repo/refs/heads/main/altstore-repo.json)
+
+[AltMaker](https://raw.githubusercontent.com/RipeStore/altmaker/main/AltMaker.json)
+
+[IPALibrary Source](https://raw.githubusercontent.com/2nkn0w/ipalibrary.me-source/main/ipalibrary_source.json)
+
+[Apptesters Repo](https://repository.apptesters.org)
+
+[TTJB IPA Repo](https://ipa.thuthuatjb.com/repo)
+
+[Shrubbery's IPAOMTK Source](https://ipaomtk-source.shrubhub.workers.dev/ipaomtk.json)
+
+[Shrubbery's IOSVIZOR Source](https://iosvizor-source.shrubhub.workers.dev/iosvizor.json)
+
+[Moe's App Hub](https://raw.githubusercontent.com/zoinkdoggie94/moes/refs/heads/main/apps.json)
+
+[ShrubLibrary (Contains 100+ repositories)](https://shrublibrary.pages.dev/#/repositories)
