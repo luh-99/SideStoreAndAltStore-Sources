@@ -62,4 +62,6 @@ Literally Sidestore/AltStore Sources
 
 [Moe's App Hub](https://raw.githubusercontent.com/zoinkdoggie94/moes/refs/heads/main/apps.json)
 
+[Recon Bolt Revived](https://raw.githubusercontent.com/TMaume/Recon-Bolt-Revived/main/source.json)
+
 [ShrubLibrary (Contains 100+ repositories)](https://shrublibrary.pages.dev/#/repositories)
