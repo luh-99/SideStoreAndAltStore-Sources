@@ -63,3 +63,5 @@ Literally Sidestore/AltStore Sources
 [Moe's App Hub](https://raw.githubusercontent.com/zoinkdoggie94/moes/refs/heads/main/apps.json)
 
 [ShrubLibrary (Contains 100+ repositories)](https://shrublibrary.pages.dev/#/repositories)
+
+[Project Exia](https://dl.projectexia.com/ios/altstore.json)
