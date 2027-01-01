@@ -63,3 +63,5 @@ Literally Sidestore/AltStore Sources
 [Moe's App Hub](https://raw.githubusercontent.com/zoinkdoggie94/moes/refs/heads/main/apps.json)
 
 [ShrubLibrary (Contains 100+ repositories)](https://shrublibrary.pages.dev/#/repositories)
+
+[Pudd1e](https://raw.githubusercontent.com/uirusu1234sub-dev/Pudd1e-releases/main/source.json)
